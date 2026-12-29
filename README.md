@@ -33,7 +33,13 @@ From this directory, use `npx vercel` for a preview and `npx vercel --prod` for 
 
 Visit https://terminal-trail.vercel.app to practice six essential commands in a simulated shell.
 
+## Terminal workflow practiced
 
-## Live project
+1. Checked Node.js, npm, and Git versions and ran the app locally.
+2. Created this repository from scratch, committed the project, and pushed it.
+3. Cloned the new repository into a separate folder.
+4. Used GitHub CLI to update the README remotely, then pulled the commit locally.
+5. Created a production deployment and a separate protected preview with Vercel CLI.
+6. Made a local change, tested it, committed and pushed it, then deployed production again.
 
-Visit https://terminal-trail.vercel.app to practice six essential commands in a simulated shell.
+The project uses CLI deployments. Automatic GitHub deployments are not configured.
