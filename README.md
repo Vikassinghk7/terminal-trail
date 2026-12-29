@@ -27,3 +27,8 @@ Commands only affect an in-memory practice filesystem. They never execute on the
 ## Deploy
 
 From this directory, use `npx vercel` for a preview and `npx vercel --prod` for production. Authenticate to your own Vercel account when prompted. This project has no environment variables or secrets.
+
+
+## Live project
+
+Visit https://terminal-trail.vercel.app to practice six essential commands in a simulated shell.
