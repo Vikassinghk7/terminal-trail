@@ -32,3 +32,8 @@ From this directory, use `npx vercel` for a preview and `npx vercel --prod` for 
 ## Live project
 
 Visit https://terminal-trail.vercel.app to practice six essential commands in a simulated shell.
+
+
+## Live project
+
+Visit https://terminal-trail.vercel.app to practice six essential commands in a simulated shell.
